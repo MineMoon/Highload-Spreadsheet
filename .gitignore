@@ -1,0 +1,11 @@
+cat << 'EOF' > .gitignore
+# Скомпилированные файлы
+spreadsheet
+*.o
+*.exe
+
+# Сырые дампы Valgrind Massif и текстовые отчеты
+*.out
+massif.out.*
+graph_*.txt
+EOF
